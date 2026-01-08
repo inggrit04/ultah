@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="cid:css-6e6bd75b-abf2-45a9-859a-2a153d74849e@mhtml.blink"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="cid:css-479634b5-bd52-48c1-83a8-4d65748cb510@mhtml.blink"
+    />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://happiestbday-mybf.netlify.app/bday.png"
+    />
+    <title>happy birthday my boyfriend!!</title>
+    <link rel="icon" href="https://i.ibb.co.com/hXZsYxZ/heart.png" />
+
+    <style>
+      /* --- CSS UNTUK WEBSITE ULTAH --- */
+
+      /* 1. Pengaturan Dasar */
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Montserrat", sans-serif; /* Menggunakan font dari HTML-mu */
+        background-color: #ffffff;
+        color: #1d3c85;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+
+      /* 2. Pengaturan Halaman (Page) */
+      .page {
+        display: none; /* Sembunyikan semua halaman */
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 20px;
+        width: 100%;
+        max-width: 450px;
+        animation: fadeIn 0.8s ease-in-out; /* Efek muncul lembut */
+      }
+
+      /* Halaman yang aktif akan tampil */
+      .page.active {
+        display: flex;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* 3. Gaya Elemen (Gambar, Teks, Tombol) */
+      img {
+        width: 80%;
+        max-width: 280px;
+        border-radius: 20px;
+        margin-bottom: 25px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        margin: 10px 0;
+        line-height: 1.4;
+      }
+
+      .highlight {
+        color: #3399ff;
+        text-decoration: underline;
+      }
+
+      p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        color: #555;
+        line-height: 1.6;
+      }
+
+      /* 4. Gaya Tombol (Button) */
+      .button {
+        background-color: #1d3c85;
+        color: white;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 50px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(29, 60, 133, 0.3);
+      }
+
+      .button:hover {
+        background-color: #3399ff;
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(51, 153, 255, 0.4);
+      }
+
+      .button:active {
+        transform: scale(0.95);
+      }
+
+      /* 5. Gaya Khusus Halaman Surat (Halaman Terakhir) */
+      .letter {
+        background: #f9fbff;
+        border-left: 4px solid #3399ff;
+        padding: 20px;
+        margin-top: 20px;
+        text-align: left;
+        border-radius: 0 15px 15px 0;
+        color: #333;
+        box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.02);
+      }
+
+      /* Custom Scrollbar untuk kotak surat */
+      .letter::-webkit-scrollbar {
+        width: 5px;
+      }
+      .letter::-webkit-scrollbar-thumb {
+        background: #3399ff;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page active" id="page1">
+      <img src="https://happiestbday-mybf.netlify.app/1.gif" alt="Cute Icon" />
+      <h1>happy birthday <span class="highlight">my boyfriend!!</span></h1>
+      <p>there’s more waiting… click to find out ✨</p>
+      <button class="button">tap ‹𝟹</button>
+    </div>
+
+    <div class="page" id="page2">
+      <img src="https://happiestbday-mybf.netlify.app/2.gif" alt="Envelope" />
+      <p>you get more amazing every year. happy birthday, baby.</p>
+      <button class="button">open it ‹𝟹</button>
+    </div>
+
+    <div class="page" id="page3">
+      <img src="rhm.jpeg" alt="Heart Icon" />
+      <p>
+        you’re already the birthday boy, did you have to be this good-looking
+        too? not fair.
+      </p>
+      <button class="button">‹𝟹</button>
+    </div>
+
+    <div class="page" id="page4">
+      <img src="yn.jpeg" alt="Love Note" />
+      <p>
+        okay okay last one fr i made something for your bday, read it slowly yaa
+        🎂
+      </p>
+      <button class="button">okaay ‹𝟹</button>
+    </div>
+
+    <div class="page" id="page5">
+      <img src="iim.jpeg" alt="Cute Love" />
+      <h1>
+        you deserve all the love in the world today and always. happy birthday,
+        my boyfriend 🤍
+      </h1>
+      <p>just two outlines, but the warmth says it all.</p>
+      <button class="button">open this (♡˙ᵕ˙♡)</button>
+    </div>
+
+    <div class="page" id="page6">
+      <img src="jln.jpeg" alt="Cute Love" />
+      <h1>
+        every year, you grow wiser, kinder, and even more amazing. happy
+        birthday, my boy ♡
+      </h1>
+      <p>just you, being effortlessly my favorite view.</p>
+      <button class="button">♡</button>
+    </div>
+
+    <div class="page" id="page7">
+      <img src="sayang.jpeg" alt="Cute Love" />
+      <h1>
+        i swear every time we take a photo together, i end up liking you even
+        more.
+      </h1>
+      <p>
+        it’s your day, my boyfriend. scroll down, i left a little letter for you
+        🎂
+      </p>
+      <button class="button">♡</button>
+    </div>
+
+    <div class="page" id="page8" style="font-family: 'Montserrat', sans-serif">
+      <h2>happy birthday my lovee-!! ૮꒰ྀི ੭˶ᵔ ᵕ ᵔ ྀི꒱੭</h2>
+      <p>
+        Ini hari spesialmu, semoga yang terbaik untukmu sayang. Selamat ulang
+        tahun, semoga kamu mendapatkan yang terbaik sayangku cintaaku, panjang
+        umur, sebuah harapan untukmu di hari ulang tahunmu, apa pun yang kamu
+        minta semoga kamu terima, apa pun yang kamu cari semoga kamu temukan,
+        apa pun yang kamu inginkan semoga terpenuhi di hari ulang tahunmu dan
+        bersama-sama, aku harap kamu akan menjalani perjalanan ini dengan
+        mengetahui bahwa kamu pantas dicintai sayang, aku harap meskipun
+        terkadang hal-hal tidak berjalan sesuai keinginanmu, kamu akan berhenti
+        mencoba, kamu tidak akan menyerah pada dirimu sendiri dan di hari-hari
+        terberatmu, aku harap kamu akan mengingatkan dirimu sendiri akan firman
+        ini "kamu pantas mendapatkan yang lebih baik, kamu layak dicintai dalam
+        hal apa pun!!". dan semoga Allah mengabulkan apa yang benar-benar
+        diinginkan hatimu, semoga Allah menjadikan segala yang kamu inginkan
+        baik untukmu, sehingga Dia menerima semua doa dan keinginanmu sayang,
+        terima kasih telah menerimaku.🥺🥺💗💗 terkadang, yang bisa diandelin
+        hanya kamu sendiri, tapi jangan pernah kamu ngerasa sendiri, jika kamu
+        butuh seseorang untuk diajak bicara aku di sini, dan selalu di sini,
+        masih punya diri kamu sendiri, kamu punya tuhan, dan aku sayang!! semoga
+        hal baik selalu beriringan bersamamu, semoga semesta selalu berpihak
+        sama kamu, semoga jalanmu selalu di permudahkan, teruslah tumbuh,
+        teruslah melangkah & berbahagia. aku akan selalu bangga atas setiap
+        proses yang sudah kamu lalui anak hebat, anak kuat, anak gantengg, aku
+        akan selalu mendukungmu!!.💐💐💗💗 dari: pacarmu(iin)
+      </p>
+      <div
+        class="letter"
+        id="letterText"
+        style="
+          white-space: pre-line;
+          font-size: 1.05rem;
+          max-height: 300px;
+          overflow-y: auto;
+          line-height: 1.6;
+          border-left: 3px solid #3399ff;
+          padding-left: 15px;
+          margin-top: 20px;
+        "
+      ></div>
+    </div>
+
+    <audio
+      id="bg-music"
+      src="https://happiestbday-mybf.netlify.app/Party.mp3"
+      autoplay=""
+      loop=""
+      muted=""
+    ></audio>
+
+    <script>
+      const buttons = document.querySelectorAll(".button");
+      const pages = document.querySelectorAll(".page");
+      let currentPage = 0;
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          // Sembunyikan halaman saat ini
+          pages[currentPage].classList.remove("active");
+
+          // Pindah ke halaman berikutnya
+          currentPage++;
+
+          if (currentPage < pages.length) {
+            pages[currentPage].classList.add("active");
+
+            // Memutar musik otomatis saat klik pertama
+            const music = document.getElementById("bg-music");
+            music.muted = false;
+            music.play();
+          }
+
+          // Khusus jika sampai di halaman surat, isi teksnya otomatis
+          if (pages[currentPage].id === "page8") {
+            document.getElementById("letterText").innerText =
+              "Tulis isi surat cinta kamu di sini ya sayang...";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
